@@ -2,6 +2,6 @@
 
 ## [Документация ](https://github.com/lanskypavel/Smart-Home-/wiki/Документация)
 
-## Участники 
+## [Участники ](https://github.com/lanskypavel/Smart-Home-/wiki/Участники)
  
 ## Ход работы 
