@@ -4,4 +4,4 @@
 
 ## [Участники ](https://github.com/lanskypavel/Smart-Home-/wiki/Участники)
  
-## Ход работы 
+## [Ход работы ](https://github.com/lanskypavel/Smart-Home-/wiki/Ход-работы)
